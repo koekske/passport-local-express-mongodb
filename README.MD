@@ -76,8 +76,8 @@ README.md
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/your-repo.git
-cd your-repo
+git clone https://github.com/koekske/passport-local-express-mongodb.git
+cd passport-local-express-mongodb
 ```
 
 ---
