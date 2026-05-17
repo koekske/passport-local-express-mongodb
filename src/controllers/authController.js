@@ -67,7 +67,6 @@ export const setup2FA = async (req, res) => {
     });
     const qrImageUrl = await qrcode.toDataURL(otpauthUrl);
     res.status(200).json({
-      secret: secret.base32,
       qrCode: qrImageUrl,
     });
   } catch (error) {
